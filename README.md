@@ -1,6 +1,6 @@
 # tadum-www
 
-The Tadum website, served by GitHub Pages at https://www.tadum.xyz.
+The Tadum website, served by GitHub Pages at https://tadum.xyz.
 
 Plain HTML and CSS with no build step. Merging to `main` publishes the site.
 
